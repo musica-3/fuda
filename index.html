@@ -8,10 +8,8 @@
     <style>
         :root {
             --navy: #16202B;
-            --ivory: #FAF8F5;
-            --ivory-trans: rgba(255, 253, 250, 0.92);
-            --gold: #D4AF37;
-            --gold-light: #E8D58C;
+            --ivory-glass: rgba(253, 251, 247, 0.78);
+            --gold: #C5A059;
             --charcoal: #2C353D;
         }
 
@@ -39,60 +37,61 @@
             position: relative;
         }
 
-        /* トップページ：背景画像をしっかり見せるためオーバーレイを薄く */
+        /* トップページ：背景image.jpgをしっかり透かせる */
         #top {
-            background: linear-gradient(rgba(22, 32, 43, 0.25), rgba(22, 32, 43, 0.45)), url('image.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(22, 32, 43, 0.15), rgba(22, 32, 43, 0.3)), url('image.jpg') center/cover no-repeat;
             text-align: center;
         }
 
         .top-content {
-            background: var(--ivory-trans);
-            padding: 45px 55px;
-            border-radius: 6px;
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
-            max-width: 600px;
+            background: var(--ivory-glass);
+            padding: 50px 40px;
+            border-radius: 12px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            max-width: 580px;
             width: 100%;
-            backdrop-filter: blur(6px);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
         }
 
         .catchphrase {
-            font-size: 0.9rem;
-            letter-spacing: 0.25em;
+            font-size: 0.85rem;
+            letter-spacing: 0.3em;
             color: #8C7335;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         h1 {
-            font-size: 2.6rem;
+            font-size: 2.5rem;
             font-weight: 500;
-            letter-spacing: 0.2em;
-            margin-bottom: 25px;
+            letter-spacing: 0.25em;
+            margin-bottom: 20px;
             color: var(--navy);
         }
 
         .intro-text {
-            font-size: 0.95rem;
-            color: #4A5560;
-            margin-bottom: 35px;
-            line-height: 2.1;
+            font-size: 0.92rem;
+            color: #555E68;
+            margin-bottom: 30px;
+            line-height: 2.2;
         }
 
-        /* ボタン・インタラクション（大人可愛い上品なデザイン） */
+        /* ボタンデザイン（洗練された大人可愛いスタイル） */
         .btn-door {
             display: inline-block;
-            padding: 14px 40px;
+            padding: 12px 36px;
             border: 1px solid var(--gold);
             color: var(--navy);
-            background: #fff;
+            background: rgba(255, 255, 255, 0.6);
             text-decoration: none;
             letter-spacing: 0.2em;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             border-radius: 30px;
             transition: all 0.3s ease;
             cursor: pointer;
             font-family: 'Zen Old Mincho', serif;
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
+            box-shadow: 0 4px 12px rgba(197, 160, 89, 0.1);
         }
 
         .btn-door:hover {
@@ -101,92 +100,155 @@
             transform: translateY(-2px);
         }
 
-        /* 店内エリア（image2.jpgを薄めのオーバーレイで） */
+        .btn-sub {
+            background: transparent;
+            border: none;
+            color: #7A6530;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            cursor: pointer;
+            letter-spacing: 0.1em;
+            text-decoration: underline;
+            font-family: 'Zen Old Mincho', serif;
+        }
+
+        .btn-sub:hover {
+            color: var(--navy);
+        }
+
+        /* 店内エリア：image2.jpgを透かせる */
         #shop {
-            background: linear-gradient(rgba(22, 32, 43, 0.3), rgba(22, 32, 43, 0.5)), url('image2.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(22, 32, 43, 0.15), rgba(22, 32, 43, 0.3)), url('image2.jpg') center/cover no-repeat;
             text-align: center;
         }
 
         .shop-box {
-            background: var(--ivory-trans);
-            padding: 45px;
-            max-width: 520px;
+            background: var(--ivory-glass);
+            padding: 45px 40px;
+            max-width: 500px;
             width: 100%;
-            border-radius: 6px;
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
-            backdrop-filter: blur(6px);
+            border-radius: 12px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
         }
 
         #shop h2 {
-            font-size: 1.7rem;
-            margin-bottom: 12px;
+            font-size: 1.6rem;
+            margin-bottom: 10px;
             color: var(--navy);
             font-weight: 500;
         }
 
         .card-table {
-            background: #F3EFE9;
+            background: rgba(243, 239, 233, 0.6);
             border: 1px dashed var(--gold);
-            border-radius: 4px;
-            padding: 30px;
-            margin: 25px auto;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 20px auto;
         }
 
         .card-slot {
-            width: 110px;
-            height: 180px;
+            width: 100px;
+            height: 160px;
             border: 1px solid var(--gold);
-            border-radius: 4px;
-            margin: 0 auto 20px;
+            border-radius: 6px;
+            margin: 0 auto 15px;
             display: flex;
             align-items: center;
             justify-content: center;
-            background: #fff;
+            background: rgba(255, 255, 255, 0.8);
             color: #777;
             font-size: 0.85rem;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
         }
 
         /* 小部屋（鑑定・物語への導き） */
         #room {
-            background: linear-gradient(rgba(22, 32, 43, 0.3), rgba(22, 32, 43, 0.5)), url('image.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(22, 32, 43, 0.2), rgba(22, 32, 43, 0.35)), url('image.jpg') center/cover no-repeat;
             text-align: center;
         }
 
         .story-result {
-            max-width: 620px;
-            background: var(--ivory-trans);
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            border-radius: 6px;
+            max-width: 580px;
+            background: var(--ivory-glass);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            border-radius: 12px;
             padding: 40px;
-            margin-top: 25px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.25);
-            backdrop-filter: blur(6px);
+            margin-bottom: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
             text-align: left;
         }
 
         .story-result h2 {
             text-align: center;
             color: var(--navy);
-            margin-bottom: 20px;
-            font-size: 1.6rem;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            font-weight: 500;
         }
 
         .bookmark-info {
-            margin-top: 25px;
-            font-size: 0.9rem;
+            margin-top: 20px;
+            font-size: 0.88rem;
             color: #555;
-            border-top: 1px solid rgba(212, 175, 55, 0.3);
-            padding-top: 20px;
+            border-top: 1px solid rgba(197, 160, 89, 0.25);
+            padding-top: 15px;
             text-align: center;
+        }
+
+        /* 小部屋リストページ（個別選択用） */
+        #library {
+            background: linear-gradient(rgba(22, 32, 43, 0.2), rgba(22, 32, 43, 0.35)), url('image2.jpg') center/cover no-repeat;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 80px;
+        }
+
+        .library-container {
+            background: var(--ivory-glass);
+            max-width: 700px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            max-height: 75vh;
+            overflow-y: auto;
+        }
+
+        .library-list {
+            list-style: none;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .library-item {
+            padding: 12px 15px;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .library-item:hover {
+            background: rgba(197, 160, 89, 0.15);
+            color: var(--navy);
         }
 
         footer {
             text-align: center;
-            padding: 25px;
+            padding: 20px;
             background: #0F161E;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             color: #8A9BA8;
             letter-spacing: 0.1em;
         }
@@ -209,6 +271,9 @@
                 静かな店内で、扉をひらいてみてください。
             </p>
             <button class="btn-door" onclick="openShop()">扉をひらく</button>
+            <div>
+                <button class="btn-sub" onclick="openLibrary()">小さな小部屋（物語の一覧を見る）</button>
+            </div>
         </div>
     </section>
 
@@ -216,29 +281,47 @@
     <section id="shop" class="hidden">
         <div class="shop-box">
             <h2>店内の木机</h2>
-            <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">深呼吸をして、今のあなたにしっくりくる一枚を選んでください。</p>
+            <p style="color: #666; font-size: 0.88rem; margin-bottom: 12px;">深呼吸をして、今のあなたにしっくりくる一枚を選んでください。</p>
             
             <div class="card-table">
                 <div class="card-slot" id="cardDisplaySlot">札置き場</div>
-                <button class="btn-door" style="width: 100%; padding: 12px;" onclick="drawCard()">札をひく</button>
+                <button class="btn-door" style="width: 100%; padding: 10px;" onclick="drawCard()">札をひく</button>
             </div>
+            <button class="btn-sub" onclick="openLibrary()">物語の一覧から選ぶ</button>
+            <br>
+            <button class="btn-sub" onclick="resetExperience()" style="margin-top: 5px;">入口へもどる</button>
         </div>
     </section>
 
-    <!-- 小部屋：カードと物語の結びつき -->
+    <!-- 小部屋：カードと物語の結びつき（ランダム結果） -->
     <section id="room" class="hidden">
         <div class="story-result">
             <p class="catchphrase" style="text-align: center; margin-bottom: 5px;">司書からの導き</p>
             <h2 id="cardTitle"></h2>
-            <p id="storyDescription" style="color: #333; line-height: 2.1;"></p>
+            <p id="storyDescription" style="color: #333; line-height: 2.1; font-size: 0.92rem;"></p>
             
             <div class="bookmark-info">
-                <p>この札は、あなたの栞に書き留められます。</p>
-                <p style="font-size: 0.82rem; color: #8C7335; margin-top: 8px;">※日常へ持ち帰り、栞のQRコードからいつでも物語の続きをお読みいただけます。</p>
+                <p>引いた札は、あなたの栞にしるされます。</p>
+                <p style="font-size: 0.8rem; color: #8C7335; margin-top: 6px;">※日常へ持ち帰り、栞のQRコードからいつでも物語の続きをお読みいただけます。</p>
             </div>
         </div>
 
-        <button class="btn-door" style="margin-top: 35px; background: var(--ivory-trans);" onclick="resetExperience()">はじめから選びなおす</button>
+        <button class="btn-door" onclick="resetExperience()">はじめから選びなおす</button>
+        <button class="btn-sub" onclick="openLibrary()" style="color: #fff; margin-top: 10px;">物語の一覧を見る</button>
+    </section>
+
+    <!-- 小部屋（物語の一覧・個別閲覧ページ） -->
+    <section id="library" class="hidden">
+        <div class="library-container">
+            <p class="catchphrase" style="text-align: center;">小さな小部屋</p>
+            <h2 style="text-align: center; color: var(--navy); font-size: 1.4rem; margin-bottom: 10px;">物語の棚（一覧）</h2>
+            <p style="font-size: 0.85rem; color: #666; text-align: center; margin-bottom: 15px;">気になる札を選んで、一篇の物語に触れてみてください。</p>
+            
+            <ul class="library-list" id="storyListContainer">
+                <!-- JSで動的に全44通りのリストを生成 -->
+            </ul>
+        </div>
+        <button class="btn-door" style="margin-top: 25px; background: var(--ivory-glass);" onclick="resetExperience()">入口へもどる</button>
     </section>
 
     <footer>
@@ -246,75 +329,65 @@
     </footer>
 
     <script>
-        // 大アルカナ22枚 × 正逆（44通り）の物語データ
         const tarotStories = [
-            // 0. 愚者
             { card: "愚者（The Fool）", rev: false, text: "風に背中を押されるように、まだ見ぬ世界へ足を踏み出すあなたへ。『名もなき旅人のスケッチブック』。地図のない道を選ぶからこそ出会える、美しい偶然の景色をお届けします。" },
             { card: "愚者（The Fool）", rev: true, text: "慎重さが心を少し足止めしているあなたへ。『石畳の停留所』。立ち止まることで気づく足元の小さな花のように、今いる場所の愛おしさを再発見する一篇です。" },
-            // 1. 魔術師
             { card: "魔術師（The Magician）", rev: false, text: "手元にある道具とアイデアで、新しい何かをはじめたくなるあなたへ。『真鍮のペンとインク瓶』。日々の暮らしの中に小さな魔法を灯すような、ものづくりの物語です。" },
             { card: "魔術師（The Magician）", rev: true, text: "準備が整うのを待っているあなたへ。『引き出しの奥の設計図』。未完成のままでも愛おしい、あなたの頭の中にあるアイデアの芽をそっと肯定してくれる一篇です。" },
-            // 2. 女教皇
             { card: "女教皇（The High Priestess）", rev: false, text: "静寂と深い思考を愛するあなたへ。『真夜中の図書室の灯り』。誰にも邪魔されない静かな時間の中で、自分の心と深く対話するための静謐な物語です。" },
             { card: "女教皇（The High Priestess）", rev: true, text: "情報の波に少しお疲れのあなたへ。『カーテンを閉めた午睡』。外界の音を遠ざけ、ご自身の内側にある静けさを取り戻すための心安らぐ一篇です。" },
-            // 3. 女帝
             { card: "女帝（The Empress）", rev: false, text: "満たされた豊かさと、慈しみの心を持つあなたへ。『庭先のハーブティー』。五感を優しく満たし、日々の暮らしを慈しむ喜びを思い出させてくれる温かな一篇です。" },
-            { card: "女帝（The Empress）", rev: true, text: "誰かのお世話で少しご自身のケアを忘れていたあなたへ。『日当たりの良い窓辺の椅子』。まずをご自身の心を一番にいたわるための、優しい休息の物語です。" },
-            // 4. 皇帝
+            { card: "女帝（The Empress）", rev: true, text: "誰かのお世話でご自身のケアを忘れていたあなたへ。『日当たりの良い窓辺の椅子』。ご自身の心を一番にいたわるための、優しい休息の物語です。" },
             { card: "皇帝（The Emperor）", rev: false, text: "自分の足でしっかりと立ち、物事を築いていくあなたへ。『古いレンガの石積』。秩序と確かな歩みが、未来の安心感を作り上げていく姿を描いた一篇です。" },
             { card: "皇帝（The Emperor）", rev: true, text: "少し肩の力を抜いて、柔軟になりたいあなたへ。『風に揺れる木製の扉』。かっちりとしたルールを少しだけ緩めて、ゆったりと構える心地よさを伝える物語です。" },
-            // 5. 教皇
             { card: "教皇（The Hierophant）", rev: false, text: "伝統や、受け継がれてきた温もりを大切にするあなたへ。『祖母の古い革表紙の本』。世代を超えて心に響く知恵と、人との絆の尊さを綴った一篇です。" },
             { card: "教皇（The Hierophant）", rev: true, text: "既存のルールから一歩はみ出してみたいあなたへ。『裏通りの古本市』。常識の少し外側にある、自分だけの小さな自由と発見を楽しむ物語です。" },
-            // 6. 恋人たち
             { card: "恋人たち（The Lovers）", rev: false, text: "心躍る選択や、大切なものと心が通い合う瞬間を迎えているあなたへ。『夕暮れのプラネタリウム』。胸の高鳴りと、直感を信じることの美しさを描いた一篇です。" },
             { card: "恋人たち（The Lovers）", rev: true, text: "複数の選択肢の間で少し迷いを感じているあなたへ。『二股の分かれ道にある標識』。どちらを選んでも間違いはないということを、そっと教えてくれる物語です。" },
-            // 7. 戦車
             { card: "戦車（The Chariot）", rev: false, text: "目標に向かってまっすぐ駆り立てる情熱を持つあなたへ。『夜行列車の窓ガラス』。スピードを上げて未来へ向かう車窓から、流れる景色を楽しむ一篇です。" },
             { card: "戦車（The Chariot）", rev: true, text: "少し立ち止まって、ペースを緩めたいあなたへ。『終着駅のカフェテラス』。アクセルを緩めて一息つくことで、本当に進みたい方角が見えてくる物語です。" },
-            // 8. 力
             { card: "力（Strength）", rev: false, text: "内なる優しさと粘り強さを秘めたあなたへ。『眠り猫のいる陽だまり』。力でねじ伏せるのではなく、包み込むような強さが奇跡を起こす心温まる一篇です。" },
             { card: "力（Strength）", rev: true, text: "気力が少しだけ内側に向かっているあなたへ。『温かいミルクティーのカップ』。無理に頑張らなくても、自分を信じてあげるだけで十分だと伝える物語です。" },
-            // 9. 隠者
             { card: "隠者（The Hermit）", rev: false, text: "ひとりの時間を愛し、内省の明かりを灯すあなたへ。『ランタンを掲げる夜の散歩道』。静かな思索の果てに、自分だけの真実を見つける知的で静謐な一篇です。" },
             { card: "隠者（The Hermit）", rev: true, text: "ひとりの世界から、外の気配に目を向けたくなったあなたへ。『窓の外の足音』。孤独の時間を経て、再び誰かと世界を分かち合う楽しさを描いた物語です。" },
-            // 10. 運命の輪
             { card: "運命の輪（Wheel of Fortune）", rev: false, text: "思いがけない巡り合わせや、良きタイミングを迎えているあなたへ。『旅する活版印刷機』。偶然手にした一冊の本が、新しい扉を開くきっかけになる一篇です。" },
             { card: "運命の輪（Wheel of Fortune）", rev: true, text: "タイミングが少し巡るのを待つ時期のあなたへ。『古い柱時計の振り子』。焦らず、ただ時の流れに身を委ねることで物事が自然と噛み合う物語です。" },
-            // 11. 正義
             { card: "正義（Justice）", rev: false, text: "物事を公平に見つめ、誠実さを大切にするあなたへ。『天秤を模した真鍮のオブジェ』。バランスの取れた心で、物事の真理を見極める知的で美しい一篇です。" },
             { card: "正義（Justice）", rev: true, text: "白黒つけすぎず、少し余白を持ちたいあなたへ。『グレーのインクで書いた手紙』。正しい答えだけでなく、心の揺らぎや曖昧さを受け入れる物語です。" },
-            // 12. 吊るされた男
             { card: "吊るされた男（The Hanged Man）", rev: false, text: "視点を変えることで、日常をまったく新しい角度から楽しむあなたへ。『逆さまの世界の美術館』。いつもと違う見方が、思いがけないひらめきをもたらす一篇です。" },
             { card: "吊るされた男（The Hanged Man）", rev: true, text: "停滞しているように見えて、実は充電期間にいるあなたへ。『雨上がりの水たまり』。動けない時間こそが、次のジャンプのための大切な準備期間である物語です。" },
-            // 13. 死神
             { card: "死神（Death）", rev: false, text: "一つの章が終わり、新しい物語のページを開こうとしているあなたへ。『古い手帳の最後のページ』。手放すことで生まれる清々しい余白と、新しい始まりを描いた一篇です。" },
             { card: "死神（Death）", rev: true, text: "変化の途中で、まだ名残惜しさを感じているあなたへ。『ドライフラワーになった薔薇』。過去の思い出を大切に抱えながら、ゆっくりと次へ向かうための物語です。" },
-            // 14. 節制
             { card: "節制（Temperance）", rev: false, text: "異なる要素を上手に混ぜ合わせ、心地よい調和を作り出すあなたへ。『ガラスの砂時計』。慌ただしい日々の中に、自分だけのちょうどいいバランスを見つける一篇です。" },
             { card: "節制（Temperance）", rev: true, text: "バランスが少し崩れて、自分を取り戻したいあなたへ。『微風に揺れるカーテン』。力を抜いて、心地よいリズムに心身をチューニングし直す物語です。" },
-            // 15. 悪魔
             { card: "悪魔（The Devil）", rev: false, text: "心地よい沼や、甘い誘惑にちょっぴり囚われているあなたへ。『深夜のチョコレートと甘い罠』。抗えない魅力に身を委ねる、少しミステリアスで魅惑的な一篇です。" },
             { card: "悪魔（The Devil）", rev: true, text: "縛られていた思い込みから、ふと自由になれたあなたへ。『開かれた鳥籠の扉』。鎖を解いて、自分の足で軽やかに外の空気を吸いに行く解放の物語です。" },
-            // 16. 塔
             { card: "塔（The Tower）", rev: false, text: "予期せぬ出来事から、古い枠組みが心地よく崩れ去ったあなたへ。『雷鳴のあとの晴れ間』。すべてがリセットされたからこそ見える、まっさらな空を描いた一篇です。" },
             { card: "塔（The Tower）", rev: true, text: "大きな変化の波が過ぎ去り、静けさが戻ってきたあなたへ。『嵐のあとの水面』。激しい揺れのあとに訪れる、深い安らぎと再構築の物語です。" },
-            // 17. 星
             { card: "星（The Star）", rev: false, text: "心に希望の光を灯し、未来へ夢を馳せるあなたへ。『屋根裏部屋の天体観測』。夜空にきらめく星々のように、あなたの心に清らかなインスピレーションを注ぐ一篇です。" },
             { card: "星（The Star）", rev: true, text: "理想と現実の間で、少し夢見がちになっているあなたへ。『水面に映る星の欠片』。届かない遠くを見るのではなく、今足元にある光に気づく物語です。" },
-            // 18. 月
             { card: "月（The Moon）", rev: false, text: "直感や夢のざわめきに耳を澄ませる、感受性豊かなあなたへ。『夜の森の小径』。あやふやすぎる霧の向こう側に、自分の内なる真実を見出す幻想的な一篇です。" },
             { card: "月（The Moon）", rev: true, text: "不安の霧が晴れ、物事の輪郭がハッキリ見えてきたあなたへ。『朝霧が晴れる湖畔』。なんとなく感じていたモヤモヤがすっきりと解消されていく安堵の物語です。" },
-            // 19. 太陽
             { card: "太陽（The Sun）", rev: false, text: "無邪気な喜びと、あたたかな光に包まれているあなたへ。『ひだまりの散歩道』。心からの笑顔とシンプルで純粋な楽しさを思い出させてくれる、明るい一篇です。" },
             { card: "太陽（The Sun）", rev: true, text: "元気は少し控えめだけど、内側でぽっと温もりを感じているあなたへ。『夕暮れのオレンジ色の光』。派手ではないけれど、じんわりと心にしみる穏やかな幸福の物語です。" },
-            // 20. 審判
             { card: "審判（The Judgement）", rev: false, text: "過去の経験が再び結びつき、大切な答えや復活の時を迎えたあなたへ。『遠くから響くラッパの音』。忘れていた情熱が再び目を覚ます、ドラマチックな一篇です。" },
             { card: "審判（The Judgement）", rev: true, text: "過去の出来事をなかなか手放せずにいるあなたへ。『アルバムのページをめくる音』。過去に区切りをつけ、新しい自分として生まれ変わるための物語です。" },
-            // 21. 世界
             { card: "世界（The World）", rev: false, text: "ひとつの美しい物語が完成し、調和の円環を迎えたあなたへ。『最後のページを閉じる瞬間』。すべてのピースが完璧に噛み合い、満ち足りた余韻に浸る一篇です。" },
             { card: "世界（The World）", rev: true, text: "完成の一歩手前で、最後の仕上げを楽しんでいるあなたへ。『未完成のパレード』。完璧を目指すのではなく、その過程の愛おしさを味わい尽くす物語です。" }
         ];
+
+        // ページ初期化時に小部屋（一覧）のリストを生成
+        window.addEventListener('DOMContentLoaded', () => {
+            const listContainer = document.getElementById('storyListContainer');
+            tarotStories.forEach((item, index) => {
+                const orientation = item.rev ? "（逆位置）" : "（正位置）";
+                const li = document.createElement('li');
+                li.className = 'library-item';
+                li.innerHTML = `<span>${item.card} ${orientation}</span> <span style="font-size:0.75rem; color:#8C7335;">読む 〉</span>`;
+                li.onclick = () => selectSpecificStory(index);
+                listContainer.appendChild(li);
+            });
+        });
 
         function openShop() {
             document.getElementById('top').classList.add('hidden');
@@ -322,24 +395,39 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        function drawCard() {
-            // 44通り（22枚×正逆）からランダムに1つ選択
-            const randomItem = tarotStories[Math.floor(Math.random() * tarotStories.length)];
-            const orientation = randomItem.rev ? "（逆位置）" : "（正位置）";
-            
-            document.getElementById('cardDisplaySlot').innerText = "引いた札";
-            document.getElementById('cardTitle').innerText = randomItem.card + " " + orientation;
-            document.getElementById('storyDescription').innerText = randomItem.text;
+        function openLibrary() {
+            document.getElementById('top').classList.add('hidden');
+            document.getElementById('shop').classList.add('hidden');
+            document.getElementById('room').classList.add('hidden');
+            document.getElementById('library').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
 
-            setTimeout(() => {
-                document.getElementById('shop').classList.add('hidden');
-                document.getElementById('room').classList.remove('hidden');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            }, 500);
+        function drawCard() {
+            const randomIndex = Math.floor(Math.random() * tarotStories.length);
+            showStoryPage(tarotStories[randomIndex]);
+        }
+
+        function selectSpecificStory(index) {
+            showStoryPage(tarotStories[index]);
+        }
+
+        function showStoryPage(item) {
+            const orientation = item.rev ? "（逆位置）" : "（正位置）";
+            document.getElementById('cardTitle').innerText = item.card + " " + orientation;
+            document.getElementById('storyDescription').innerText = item.text;
+
+            document.getElementById('top').classList.add('hidden');
+            document.getElementById('shop').classList.add('hidden');
+            document.getElementById('library').classList.add('hidden');
+            document.getElementById('room').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function resetExperience() {
             document.getElementById('room').classList.add('hidden');
+            document.getElementById('shop').classList.add('hidden');
+            document.getElementById('library').classList.add('hidden');
             document.getElementById('top').classList.remove('hidden');
             document.getElementById('cardDisplaySlot').innerText = "札置き場";
             window.scrollTo({ top: 0, behavior: 'smooth' });
